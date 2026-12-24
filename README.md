@@ -86,7 +86,7 @@ I created four security groups with Dynamic User membership: `SG-Dept-Finance`, 
 (user.department -eq "Finance") and (user.accountEnabled -eq true)
 ```
 
-![Dynamic membership rule for the Finance group: department equals Finance and the account is enabled](images/01-dynamic-group-rule.png)
+![Dynamic membership rule for the Finance group: department equals Finance and the account is enabled](images/01-dynamic-group-rule%20%281%29.png)
 
 ### 2. HR feed
 
@@ -112,23 +112,23 @@ Connect-MgGraph -Scopes "User.ReadWrite.All","Group.ReadWrite.All" -NoWelcome
 
 **Before you run it:** replace `yourtenant` in the command and in the `ManagerUpn` column of `joiners.csv` with your own tenant name, or the manager lookups will fail. When the dry run looks right, run the command again without `-WhatIf` to create the users.
 
-![Dry run result showing 20 rows with the status WhatIf](images/03-dry-run-passed.png)
+![Dry run result showing 20 rows with the status WhatIf](images/03-dry-run-passed%20%281%29.png)
 
 ### 4. Access check
 
 After the accounts were created, I opened each group in the Entra admin center and confirmed that it had five members.
 
-![SG-Dept-IT group in the Entra admin center with five members](images/04-group-members.png)
+![SG-Dept-IT group in the Entra admin center with five members](images/04-group-members%20%281%29.png)
 
 ### 5. First sign-in
 
 I enabled Temporary Access Pass in the authentication methods policy, with a 1-hour default lifetime and an 8-hour maximum. I then signed in as a new hire and confirmed that the job title from the HR feed appeared on the profile.
 
-![New hire Ana Lab signed in, with the job title Accountant from the HR feed](images/05-first-sign-in.png)
+![New hire Ana Lab signed in, with the job title Accountant from the HR feed](images/05-first-sign-in%20%281%29.png)
 
 ## Troubleshooting
 
-![First script run showing 20 rows with the status Failed](images/02-first-run-failed.png)
+![First script run showing 20 rows with the status Failed](images/02-first-run-failed%20%281%29.png)
 
 | Problem | Cause | Fix |
 | --- | --- | --- |
