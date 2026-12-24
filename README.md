@@ -11,7 +11,7 @@ IAM-101 is the first of 11 labs covering identity and access management in Micro
 | | |
 | --- | --- |
 | **Author** | Markil Johnson |
-| **Environment** | Dedicated Microsoft Entra ID lab tenant |
+| **Environment** | Dedicated Microsoft Entra ID P2 lab tenant |
 | **Focus areas** | Identity lifecycle, access governance, privileged access, authentication, and automation |
 
 ### Lab Roadmap
@@ -63,7 +63,7 @@ This lab addresses all three. Accounts come from one HR feed, group membership f
 ## Prerequisites
 
 - PowerShell 7
-- A Microsoft Entra ID test tenant with P1 licensing, which dynamic groups require
+- A Microsoft Entra ID test tenant with P1 licensing or higher for dynamic groups (this lab was built on P2)
 - An admin account that can create users and groups and consent to Microsoft Graph permissions
 
 ## How It Works
