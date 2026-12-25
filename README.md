@@ -19,7 +19,7 @@ IAM-101 is the first of 11 labs covering identity and access management in Micro
 | Phase | Lab | Topic | Status |
 | --- | --- | --- | --- |
 | 1. Foundation | IAM-101 | Automated Joiner Onboarding | Complete |
-| 1. Foundation | IAM-103 | Conditional Access and Emergency Access Accounts | Planned |
+| 1. Foundation | IAM-103 | Conditional Access and Emergency Access Accounts | In Progress |
 | 1. Foundation | IAM-104 | SAML Single Sign-On | Planned |
 | 2. Access Control | IAM-105 | Privileged Identity Management (PIM) | Planned |
 | 2. Access Control | IAM-107 | Access Packages | Planned |
